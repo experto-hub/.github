@@ -16,12 +16,12 @@
 Turn engineering claims into evidence. We build focused, inspectable tools that make complex
 systems easier to verify, reproduce, and operate with confidence.
 
-## Public projects
+## Public & platform engineering
 
 | Project | Purpose |
 | --- | --- |
-| **[System Proof](https://github.com/experto-hub/system-proof)** | A typed Java framework for defining system-test topologies, running real components, and retaining evidence-backed diagnostics. |
-| **[CI Images](https://github.com/experto-hub/ci-images)** | Narrow, contract-tested CI toolchains for Node.js, Python, and Java. |
+| **[System Proof](https://github.com/experto-hub/system-proof)** | A typed Java 21 framework for defining system-test topologies, enforcing causal protocol ordering across real components, and retaining secret-safe, evidence-backed diagnostics. |
+| **Experto Hub Platform** *(sovereign private core)* | A capabilities-first engineering and delivery platform uniting declarative CUE/Go lifecycle contracts, zero-plaintext secret governance, isolated CI qualification, and synchronized knowledge and work planes. |
 
 ## How we work
 
